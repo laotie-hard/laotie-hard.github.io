@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Thu, 19 Nov 2026 22:48:42 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Mon, 07 Dec 2026 10:36:17 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
 1.定义
 ```
 typedef int elemtype;
@@ -191,7 +191,145 @@ int main(){
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围
 2.  边界数据值（特值），注意输入数据边界
 3.  算法的复杂度，打表防超时
-4. 数学学习（数论，）。</description><guid isPermaLink="true">https://laotie-hard.github.io/post/acm-learning.html</guid><pubDate>Tue, 20 Oct 2026 01:35:54 +0000</pubDate></item><item><title>cslearning-数据结构-顺序线性表</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---shun-xu-xian-xing-biao.html</link><description>//由于我先在word上做笔记，部分大小写可能出现混乱（首字母）
+4. 数学学习（数论，图论）
+
+# 查并集
+
+## 表示方法：
+set[i]==i,则i表示是该集合的根
+set[i]==j,表示j是i的节点
+
+## 查找根
+````
+int find(int x){
+while(set[x]!=x){
+x=set[x];
+}
+return x;
+}
+````
+
+## 合并根
+````
+void merge(int x,int y){
+int fx=find(x);
+int fy=find(y);
+if(fx!=fy){
+set[fx]=fy;
+}
+}
+````
+
+# 贪心&amp;递推
+## 贪心
+局部最优-&gt;全局最优
+......
+## 递推
+选取分类讨论量：
+种类（类型），合法性，子问题（卡特兰数：C(2n n)/n+1（A肯定比B在过程中多，分块......））
+......
+
+# 二分
+## 二分查找(要求有序)
+````
+int find(int *a,int key,int l){
+int left=0;
+int right=l-1;
+while(left&lt;=right){
+int mid=(left+right)/2;
+if(a[mid]==key)
+return mid;
+else if(a[mid]&gt;key)
+right=mid-1;
+}
+else
+left=mid+1;
+return -1;
+}
+````
+## 三分查找(凹凸性)
+````
+//以凸函数找极大值为例
+double left=0;
+double right=x-1;
+int n= //精度
+while(n--){
+double lmid=(2left+right)/3;
+double rmid=(left+2right)/3;
+if(lmid&gt;=rmid)
+right=rmid;
+else
+left=lmid;
+}
+return (l+r)/2;
+````
+## 二分答案
+问题具有单调性且存在上下界，可每次进行二分查找判断是否满足条件
+
+# 常见STL or ALGORITHM
+## vector
+v.push_back(x);       // void
+v.pop_back();         // void
+v.size();             // size_t，元素个数
+v.empty();            // bool，是否为空
+v.front();            // 引用，第一个元素
+v.back();             // 引用，最后一个元素
+v[i];                 // 引用，第 i 个元素
+v.begin();            // 迭代器
+v.end();              // 迭代器
+v.insert(it, x);      // 迭代器，指向新插入元素
+v.erase(it);          // 迭代器，指向删除后的下一个元素
+v.clear();            // void
+## string
+s.size();             // size_t
+s.length();           // size_t
+s.empty();            // bool
+s[i];                 // char&amp;
+s.push_back(c);       // void
+s.append(t);          // string&amp;
+s.insert(pos, t);     // string&amp;
+s.erase(pos, len);     // string&amp;
+s.substr(pos, len);    // string，截取子串
+s.find(t);            // size_t，找到返回下标；找不到返回 string::npos
+s.c_str();            // const char*
+s + t;                // string
+## stack
+st.push(x);           // void
+st.pop();             // void
+st.top();             // 引用，栈顶元素
+st.size();            // size_t
+st.empty();           // bool
+## queue
+q.push(x);            // void
+q.pop();              // void
+q.front();            // 队首元素
+q.back();             // 队尾元素
+q.size();             // size_t
+q.empty();            // bool
+## set / map
+s.insert(x);
+// set：pair&lt;iterator, bool&gt;
+// bool 表示是否插入成功
+
+s.erase(it);          // 迭代器（C++11 后）
+s.erase(x);           // size_t，删除的元素数量
+s.find(x);            // 迭代器；找不到返回 end()
+s.count(x);           // size_t，元素出现次数
+s.empty();            // bool
+s.size();             // size_t
+
+## map
+m[key];               // 若不存在则插入，并返回对应值的引用
+m[key] = value;       // 给对应值赋值
+m.find(key);          // 迭代器；找不到返回 end()
+m.count(key);         // size_t，通常为 0 或 1
+
+## algorithm
+sort(begin, end);              // void
+reverse(begin, end);          // void
+find(begin, end, value);      // 迭代器；找不到返回 end()
+count(begin, end, value);     // 对应类型，通常是 size_t
+next_permutation(begin, end); // bool,end为最大排序。</description><guid isPermaLink="true">https://laotie-hard.github.io/post/acm-learning.html</guid><pubDate>Tue, 20 Oct 2026 01:35:54 +0000</pubDate></item><item><title>cslearning-数据结构-顺序线性表</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---shun-xu-xian-xing-biao.html</link><description>//由于我先在word上做笔记，部分大小写可能出现混乱（首字母）
 一：线性表
   1.数据元素的有限序列，由起始节点到终端结点，前驱与后继 
   2.1顺序存储：占用一片连续的存储空间
