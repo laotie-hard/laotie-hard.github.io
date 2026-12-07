@@ -184,3 +184,20 @@ reverse(begin, end);          // void
 find(begin, end, value);      // 迭代器；找不到返回 end()
 count(begin, end, value);     // 对应类型，通常是 size_t
 next_permutation(begin, end); // bool,end为最大排序
+
+# 前缀和，差分
+## 前缀和
+//已知a[i]
+int p[i];
+p[0]=0;
+for(int t=0;t<i;t++){
+p[t]+=a[i];
+}
+## 差分
+//已知a[i]
+int p[i];
+for(int t=i-1;t>=1;t--){
+p[t]=a[t]-a[t-1];
+}
+#动态规划
+从头到尾->从尾到头（子问题拆解）
