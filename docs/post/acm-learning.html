@@ -199,20 +199,25 @@ next_permutation(begin, end); // bool,end为最大排序
 
 # 前缀和，差分
 ## 前缀和
+````
 //已知a[i]
 int p[i];
 p[0]=0;
 for(int t=0;t<i;t++){
 p[t]+=a[i];
 }
+````
 ## 差分
+````
 //已知a[i]
 int p[i];
 for(int t=i-1;t>=1;t--){
 p[t]=a[t]-a[t-1];
 }
+````
 #动态规划
-从头到尾->从尾到头（子问题拆解）。">
+从头到尾->从尾到头（子问题拆解） （数轴，数塔 ）
+从前到后累加。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -403,20 +408,25 @@ next_permutation(begin, end); // bool,end为最大排序
 
 # 前缀和，差分
 ## 前缀和
+````
 //已知a[i]
 int p[i];
 p[0]=0;
 for(int t=0;t<i;t++){
 p[t]+=a[i];
 }
+````
 ## 差分
+````
 //已知a[i]
 int p[i];
 for(int t=i-1;t>=1;t--){
 p[t]=a[t]-a[t-1];
 }
+````
 #动态规划
-从头到尾->从尾到头（子问题拆解）。">
+从头到尾->从尾到头（子问题拆解） （数轴，数塔 ）
+从前到后累加。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -659,20 +669,23 @@ count(begin, end, value);     // 对应类型，通常是 size_t<br>
 next_permutation(begin, end); // bool,end为最大排序</p>
 <h1>前缀和，差分</h1>
 <h2>前缀和</h2>
-<p>//已知a[i]<br>
-int p[i];<br>
-p[0]=0;<br>
-for(int t=0;t&lt;i;t++){<br>
-p[t]+=a[i];<br>
-}</p>
+<pre class="notranslate"><code class="notranslate">//已知a[i]
+int p[i];
+p[0]=0;
+for(int t=0;t&lt;i;t++){
+p[t]+=a[i];
+}
+</code></pre>
 <h2>差分</h2>
-<p>//已知a[i]<br>
-int p[i];<br>
-for(int t=i-1;t&gt;=1;t--){<br>
-p[t]=a[t]-a[t-1];<br>
-}<br>
-#动态规划<br>
-从头到尾-&gt;从尾到头（子问题拆解）</p></div>
+<pre class="notranslate"><code class="notranslate">//已知a[i]
+int p[i];
+for(int t=i-1;t&gt;=1;t--){
+p[t]=a[t]-a[t-1];
+}
+</code></pre>
+<p>#动态规划<br>
+从头到尾-&gt;从尾到头（子问题拆解） （数轴，数塔 ）<br>
+从前到后累加</p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
