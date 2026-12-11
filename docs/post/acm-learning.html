@@ -57,8 +57,22 @@ int main(){
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围
 2.  边界数据值（特值），注意输入数据边界
 3.  算法的复杂度，打表防超时
-4. 数学学习（数论，图论）
-
+4. 数学学习（数论，图论）{
+(a+b)%n==(a%n+b%n)%n
+......
+}
+lcm=a*b/gcd(a,b)
+gcd数(a,b){
+````
+   //a大b小
+while(b!=0){
+int t=a%b;
+a=b;
+b=t;
+}
+return a;
+}
+````
 # 查并集
 
 ## 表示方法：
@@ -254,6 +268,19 @@ cnt++;
 思路：数组升维
 
 # 快速幂
+//a^n
+1.多重背包思想，十进制转二进制
+````
+long long r=1;
+while(n!=0){
+if(n%2==1){     //二进制尾位是1
+r*=a;
+}
+a*=a;
+n/=2;
+}
+return r;
+````
 。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
@@ -303,8 +330,22 @@ int main(){
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围
 2.  边界数据值（特值），注意输入数据边界
 3.  算法的复杂度，打表防超时
-4. 数学学习（数论，图论）
-
+4. 数学学习（数论，图论）{
+(a+b)%n==(a%n+b%n)%n
+......
+}
+lcm=a*b/gcd(a,b)
+gcd数(a,b){
+````
+   //a大b小
+while(b!=0){
+int t=a%b;
+a=b;
+b=t;
+}
+return a;
+}
+````
 # 查并集
 
 ## 表示方法：
@@ -500,6 +541,19 @@ cnt++;
 思路：数组升维
 
 # 快速幂
+//a^n
+1.多重背包思想，十进制转二进制
+````
+long long r=1;
+while(n!=0){
+if(n%2==1){     //二进制尾位是1
+r*=a;
+}
+a*=a;
+n/=2;
+}
+return r;
+````
 。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
@@ -615,8 +669,22 @@ int main(){
 <li>变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围</li>
 <li>边界数据值（特值），注意输入数据边界</li>
 <li>算法的复杂度，打表防超时</li>
-<li>数学学习（数论，图论）</li>
+<li>数学学习（数论，图论）{<br>
+(a+b)%n==(a%n+b%n)%n<br>
+......<br>
+}<br>
+lcm=a*b/gcd(a,b)<br>
+gcd数(a,b){</li>
 </ol>
+<pre class="notranslate"><code class="notranslate">   //a大b小
+while(b!=0){
+int t=a%b;
+a=b;
+b=t;
+}
+return a;
+}
+</code></pre>
 <h1>查并集</h1>
 <h2>表示方法：</h2>
 <p>set[i]==i,则i表示是该集合的根<br>
@@ -791,7 +859,19 @@ cnt++;
 </code></pre>
 <h2>多维背包（加参数）</h2>
 <p>思路：数组升维</p>
-<h1>快速幂</h1></div>
+<h1>快速幂</h1>
+<p>//a^n<br>
+1.多重背包思想，十进制转二进制</p>
+<pre class="notranslate"><code class="notranslate">long long r=1;
+while(n!=0){
+if(n%2==1){     //二进制尾位是1
+r*=a;
+}
+a*=a;
+n/=2;
+}
+return r;
+</code></pre></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
