@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Tue, 08 Dec 2026 12:32:21 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Fri, 11 Dec 2026 03:31:49 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
 1.定义
 ```
 typedef int elemtype;
@@ -351,7 +351,44 @@ p[t]=a[t]-a[t-1];
 ````
 #动态规划
 从头到尾-&gt;从尾到头（子问题拆解） （数轴，数塔 ）
-从前到后累加。</description><guid isPermaLink="true">https://laotie-hard.github.io/post/acm-learning.html</guid><pubDate>Tue, 20 Oct 2026 01:35:54 +0000</pubDate></item><item><title>cslearning-数据结构-顺序线性表</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---shun-xu-xian-xing-biao.html</link><description>//由于我先在word上做笔记，部分大小写可能出现混乱（首字母）
+从前到后累加（前一个......前n个）
+
+# 背包问题
+## 01背包
+````
+//为防止数据覆盖，从后往前遍历
+//dp[]储存价值兼容量，w[]储存物品体积,v[]储存物品价值
+for(int t=1;t&lt;=n;t++){
+for(int p=V;p&gt;=w[t];p--){
+dp[p]=max{dp[p],dp[p-w[t]]+v[t]}
+}
+}
+````
+## 完全背包
+从前往后遍历即可（要覆盖）
+## 多重背包（每个物体有限个）
+思路：把有限个物品用二进制拆分
+n=1+2+4+8+......+余项
+````
+int t=1;
+while(n&gt;=t){
+w[cnt]=a*t;
+v[cnt]=b*t;
+cnt++;
+x-=t;
+t*=2;
+}
+if(x){     //余项
+w[cnt]=a*x;
+v[cnt]=b*x;
+cnt++;
+}
+````
+## 多维背包（加参数）
+思路：数组升维
+
+# 快速幂
+。</description><guid isPermaLink="true">https://laotie-hard.github.io/post/acm-learning.html</guid><pubDate>Tue, 20 Oct 2026 01:35:54 +0000</pubDate></item><item><title>cslearning-数据结构-顺序线性表</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---shun-xu-xian-xing-biao.html</link><description>//由于我先在word上做笔记，部分大小写可能出现混乱（首字母）
 一：线性表
   1.数据元素的有限序列，由起始节点到终端结点，前驱与后继 
   2.1顺序存储：占用一片连续的存储空间

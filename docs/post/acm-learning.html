@@ -217,7 +217,44 @@ p[t]=a[t]-a[t-1];
 ````
 #动态规划
 从头到尾->从尾到头（子问题拆解） （数轴，数塔 ）
-从前到后累加。">
+从前到后累加（前一个......前n个）
+
+# 背包问题
+## 01背包
+````
+//为防止数据覆盖，从后往前遍历
+//dp[]储存价值兼容量，w[]储存物品体积,v[]储存物品价值
+for(int t=1;t<=n;t++){
+for(int p=V;p>=w[t];p--){
+dp[p]=max{dp[p],dp[p-w[t]]+v[t]}
+}
+}
+````
+## 完全背包
+从前往后遍历即可（要覆盖）
+## 多重背包（每个物体有限个）
+思路：把有限个物品用二进制拆分
+n=1+2+4+8+......+余项
+````
+int t=1;
+while(n>=t){
+w[cnt]=a*t;
+v[cnt]=b*t;
+cnt++;
+x-=t;
+t*=2;
+}
+if(x){     //余项
+w[cnt]=a*x;
+v[cnt]=b*x;
+cnt++;
+}
+````
+## 多维背包（加参数）
+思路：数组升维
+
+# 快速幂
+。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -426,7 +463,44 @@ p[t]=a[t]-a[t-1];
 ````
 #动态规划
 从头到尾->从尾到头（子问题拆解） （数轴，数塔 ）
-从前到后累加。">
+从前到后累加（前一个......前n个）
+
+# 背包问题
+## 01背包
+````
+//为防止数据覆盖，从后往前遍历
+//dp[]储存价值兼容量，w[]储存物品体积,v[]储存物品价值
+for(int t=1;t<=n;t++){
+for(int p=V;p>=w[t];p--){
+dp[p]=max{dp[p],dp[p-w[t]]+v[t]}
+}
+}
+````
+## 完全背包
+从前往后遍历即可（要覆盖）
+## 多重背包（每个物体有限个）
+思路：把有限个物品用二进制拆分
+n=1+2+4+8+......+余项
+````
+int t=1;
+while(n>=t){
+w[cnt]=a*t;
+v[cnt]=b*t;
+cnt++;
+x-=t;
+t*=2;
+}
+if(x){     //余项
+w[cnt]=a*x;
+v[cnt]=b*x;
+cnt++;
+}
+````
+## 多维背包（加参数）
+思路：数组升维
+
+# 快速幂
+。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -685,7 +759,39 @@ p[t]=a[t]-a[t-1];
 </code></pre>
 <p>#动态规划<br>
 从头到尾-&gt;从尾到头（子问题拆解） （数轴，数塔 ）<br>
-从前到后累加</p></div>
+从前到后累加（前一个......前n个）</p>
+<h1>背包问题</h1>
+<h2>01背包</h2>
+<pre class="notranslate"><code class="notranslate">//为防止数据覆盖，从后往前遍历
+//dp[]储存价值兼容量，w[]储存物品体积,v[]储存物品价值
+for(int t=1;t&lt;=n;t++){
+for(int p=V;p&gt;=w[t];p--){
+dp[p]=max{dp[p],dp[p-w[t]]+v[t]}
+}
+}
+</code></pre>
+<h2>完全背包</h2>
+<p>从前往后遍历即可（要覆盖）</p>
+<h2>多重背包（每个物体有限个）</h2>
+<p>思路：把有限个物品用二进制拆分<br>
+n=1+2+4+8+......+余项</p>
+<pre class="notranslate"><code class="notranslate">int t=1;
+while(n&gt;=t){
+w[cnt]=a*t;
+v[cnt]=b*t;
+cnt++;
+x-=t;
+t*=2;
+}
+if(x){     //余项
+w[cnt]=a*x;
+v[cnt]=b*x;
+cnt++;
+}
+</code></pre>
+<h2>多维背包（加参数）</h2>
+<p>思路：数组升维</p>
+<h1>快速幂</h1></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
