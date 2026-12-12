@@ -47,6 +47,7 @@ int main(){
 3.  算法的复杂度，打表防超时
 4. 数学学习（数论，图论）{
 (a+b)%n==(a%n+b%n)%n
+(a*b)%m=(a%m*b%m)%m
 ......
 }
 lcm=a*b/gcd(a,b)
@@ -268,4 +269,80 @@ a*=a;
 n/=2;
 }
 return r;
+````
+# 幂取模
+````
+// 1 2 处防止a或a*a过大（对某个数多次取模运算不会改变结果，反而能防止数值爆炸）
+long long r=1;
+a=a%m;   // 1
+while(n!=0){
+if(n%2==1){     //二进制尾位是1
+r=(r*a)%m;
+}
+a=(a*a)%m;   //  2
+n/=2;
+}
+return r;
+````
+
+# bfs（最短路径）
+利用队列搜索树（二叉树），图
+把问题转换成树/图状态（状态转移）
+额外状态数组避免重复计算
+多向数组：
+````
+int dir[4][2]={{0,-1},{0,1},{1,0},{-1,0}};  //4 2表示四个方向二维，存储位移大小
+//（x1,y1）->（x2,y2）
+for(int t=0;t<4;i++){
+x2=x1+dir[i][0];
+y2=y1+dir[i][1];
+}
+````
+
+# 素数筛
+## 暴力 for i=2 to i*i<=n
+## 埃式筛（素数的倍数是合数）
+ ````
+vector<bool>isprime(n+1,true);
+for(int p=2;p*p<=n;p++){
+if(isprime[p]){
+for(int i=p*p;i<=n;i+=p){  //精髓：i=p*p（防止部分公倍数重叠）
+isprime[i]=false;
+}
+}
+} 
+````
+ # kmp
+通过对字串的标记方便遍历（字串不回退）
+## next数表（相同前后缀）
+````
+int next[n];
+next[0]=0;
+next[1]=0;
+int j=0;    // i表示主串 j表示副串
+for(int t=1;t<=n;t++){
+while(j>0&&T[i]!=T[j]){
+j=next[j];
+}
+if(T[i]==T[j]){
+j++;
+}
+next[i+1]=j;
+}
+````
+## 匹配
+````
+int j=0;
+for(int i=1;i<=n;i++){
+while(j>0&&P[i]!=T[j]){
+j=next[j];
+}
+if(P[i]==T[j]){
+j++;
+}
+if(j==n){
+cout<<i-n+1;
+j=next[j];
+}
+}
 ````
