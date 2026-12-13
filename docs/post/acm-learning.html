@@ -108,6 +108,7 @@ set[fx]=fy;
 ## 递推
 选取分类讨论量：
 种类（类型），合法性，子问题（卡特兰数：C(2n n)/n+1（A肯定比B在过程中多，分块......））
+先设置return条件再设置具体细节
 ......
 
 # 二分
@@ -301,6 +302,21 @@ return r;
 利用队列搜索树（二叉树），图
 把问题转换成树/图状态（状态转移）
 额外状态数组避免重复计算
+````
+struct cur,nex;
+······
+queue <struct> q;
+vector<int>vis{0};   //判断是否重复
+q.push(cur)
+while(!q.empty()){
+cur=q.front();   //更新cur
+q.pop();
+if(cur.···==···)
+···
+nex=····   //设置nex，注意剪枝，最后把nex放入q进行更新
+}
+
+````
 多向数组：
 ````
 int dir[4][2]={{0,-1},{0,1},{1,0},{-1,0}};  //4 2表示四个方向二维，存储位移大小
@@ -339,8 +355,8 @@ j=next[j];
 if(T[i]==T[j]){
 j++;
 }
-next[i+1]=j;
 }
+next[i+1]=j;
 ````
 ## 匹配
 ````
@@ -352,12 +368,45 @@ j=next[j];
 if(P[i]==T[j]){
 j++;
 }
-if(j==n){
+if(j==m){
 cout<<i-n+1;
 j=next[j];
 }
 }
-````。">
+````
+
+# dfs(深搜)
+## 全排列
+````
+void dfs(int step){
+if(step==n+1){   //结束递推
+for(int i=0;i<n;i++){
+cout<<num[i];
+}
+return;
+}
+for(int t=1;t<=n;i++){
+if(vis[i]==0){
+num[step]=i;
+vis[i]=1;
+dfs(step+1);
+vis[i]=0;   //  ！！！回溯
+}
+}
+````
+也可以在main里对一些情况进行剪枝
+**回溯**
+
+# 二分匹配
+
+
+# 高精度
+
+# 线段树
+
+# 树状数组
+
+# 字符串哈希&&哈希。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -457,6 +506,7 @@ set[fx]=fy;
 ## 递推
 选取分类讨论量：
 种类（类型），合法性，子问题（卡特兰数：C(2n n)/n+1（A肯定比B在过程中多，分块......））
+先设置return条件再设置具体细节
 ......
 
 # 二分
@@ -650,6 +700,21 @@ return r;
 利用队列搜索树（二叉树），图
 把问题转换成树/图状态（状态转移）
 额外状态数组避免重复计算
+````
+struct cur,nex;
+······
+queue <struct> q;
+vector<int>vis{0};   //判断是否重复
+q.push(cur)
+while(!q.empty()){
+cur=q.front();   //更新cur
+q.pop();
+if(cur.···==···)
+···
+nex=····   //设置nex，注意剪枝，最后把nex放入q进行更新
+}
+
+````
 多向数组：
 ````
 int dir[4][2]={{0,-1},{0,1},{1,0},{-1,0}};  //4 2表示四个方向二维，存储位移大小
@@ -688,8 +753,8 @@ j=next[j];
 if(T[i]==T[j]){
 j++;
 }
-next[i+1]=j;
 }
+next[i+1]=j;
 ````
 ## 匹配
 ````
@@ -701,12 +766,45 @@ j=next[j];
 if(P[i]==T[j]){
 j++;
 }
-if(j==n){
+if(j==m){
 cout<<i-n+1;
 j=next[j];
 }
 }
-````。">
+````
+
+# dfs(深搜)
+## 全排列
+````
+void dfs(int step){
+if(step==n+1){   //结束递推
+for(int i=0;i<n;i++){
+cout<<num[i];
+}
+return;
+}
+for(int t=1;t<=n;i++){
+if(vis[i]==0){
+num[step]=i;
+vis[i]=1;
+dfs(step+1);
+vis[i]=0;   //  ！！！回溯
+}
+}
+````
+也可以在main里对一些情况进行剪枝
+**回溯**
+
+# 二分匹配
+
+
+# 高精度
+
+# 线段树
+
+# 树状数组
+
+# 字符串哈希&&哈希。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -866,6 +964,7 @@ set[fx]=fy;
 <h2>递推</h2>
 <p>选取分类讨论量：<br>
 种类（类型），合法性，子问题（卡特兰数：C(2n n)/n+1（A肯定比B在过程中多，分块......））<br>
+先设置return条件再设置具体细节<br>
 ......</p>
 <h1>二分</h1>
 <h2>二分查找(要求有序)</h2>
@@ -1041,8 +1140,22 @@ return r;
 <h1>bfs（最短路径）</h1>
 <p>利用队列搜索树（二叉树），图<br>
 把问题转换成树/图状态（状态转移）<br>
-额外状态数组避免重复计算<br>
-多向数组：</p>
+额外状态数组避免重复计算</p>
+<pre class="notranslate"><code class="notranslate">struct cur,nex;
+······
+queue &lt;struct&gt; q;
+vector&lt;int&gt;vis{0};   //判断是否重复
+q.push(cur)
+while(!q.empty()){
+cur=q.front();   //更新cur
+q.pop();
+if(cur.···==···)
+···
+nex=····   //设置nex，注意剪枝，最后把nex放入q进行更新
+}
+
+</code></pre>
+<p>多向数组：</p>
 <pre class="notranslate"><code class="notranslate">int dir[4][2]={{0,-1},{0,1},{1,0},{-1,0}};  //4 2表示四个方向二维，存储位移大小
 //（x1,y1）-&gt;（x2,y2）
 for(int t=0;t&lt;4;i++){
@@ -1076,8 +1189,8 @@ j=next[j];
 if(T[i]==T[j]){
 j++;
 }
-next[i+1]=j;
 }
+next[i+1]=j;
 </code></pre>
 <h2>匹配</h2>
 <pre class="notranslate"><code class="notranslate">int j=0;
@@ -1088,12 +1201,37 @@ j=next[j];
 if(P[i]==T[j]){
 j++;
 }
-if(j==n){
+if(j==m){
 cout&lt;&lt;i-n+1;
 j=next[j];
 }
 }
-</code></pre></div>
+</code></pre>
+<h1>dfs(深搜)</h1>
+<h2>全排列</h2>
+<pre class="notranslate"><code class="notranslate">void dfs(int step){
+if(step==n+1){   //结束递推
+for(int i=0;i&lt;n;i++){
+cout&lt;&lt;num[i];
+}
+return;
+}
+for(int t=1;t&lt;=n;i++){
+if(vis[i]==0){
+num[step]=i;
+vis[i]=1;
+dfs(step+1);
+vis[i]=0;   //  ！！！回溯
+}
+}
+</code></pre>
+<p>也可以在main里对一些情况进行剪枝<br>
+<strong>回溯</strong></p>
+<h1>二分匹配</h1>
+<h1>高精度</h1>
+<h1>线段树</h1>
+<h1>树状数组</h1>
+<h1>字符串哈希&amp;&amp;哈希</h1></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
