@@ -406,7 +406,18 @@ vis[i]=0;   //  ！！！回溯
 
 # 树状数组
 
-# 字符串哈希&&哈希。">
+# 字符串哈希&&哈希
+散列函数映射
+问题1：连续大位置导致空间浪费
+直接定址法：
+H（key）=a*key+b(特殊情况a=1,b=0)
+问题2：数据过于散乱
+除留余数法：
+H（key）=key%p(p一般取小于等于表长的最大质数
+问题三：除余时出现冲突
+开放定址法：
+线性探测法为冲突数找存放位置：规定表尾的下一位是表头，把冲突数放到原数后的第一个空位，装填因子=装填数/表长
+删除时把删除位置装上别的数防止搜索时阶段。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -804,7 +815,18 @@ vis[i]=0;   //  ！！！回溯
 
 # 树状数组
 
-# 字符串哈希&&哈希。">
+# 字符串哈希&&哈希
+散列函数映射
+问题1：连续大位置导致空间浪费
+直接定址法：
+H（key）=a*key+b(特殊情况a=1,b=0)
+问题2：数据过于散乱
+除留余数法：
+H（key）=key%p(p一般取小于等于表长的最大质数
+问题三：除余时出现冲突
+开放定址法：
+线性探测法为冲突数找存放位置：规定表尾的下一位是表头，把冲突数放到原数后的第一个空位，装填因子=装填数/表长
+删除时把删除位置装上别的数防止搜索时阶段。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -1231,7 +1253,18 @@ vis[i]=0;   //  ！！！回溯
 <h1>高精度</h1>
 <h1>线段树</h1>
 <h1>树状数组</h1>
-<h1>字符串哈希&amp;&amp;哈希</h1></div>
+<h1>字符串哈希&amp;&amp;哈希</h1>
+<p>散列函数映射<br>
+问题1：连续大位置导致空间浪费<br>
+直接定址法：<br>
+H（key）=a*key+b(特殊情况a=1,b=0)<br>
+问题2：数据过于散乱<br>
+除留余数法：<br>
+H（key）=key%p(p一般取小于等于表长的最大质数<br>
+问题三：除余时出现冲突<br>
+开放定址法：<br>
+线性探测法为冲突数找存放位置：规定表尾的下一位是表头，把冲突数放到原数后的第一个空位，装填因子=装填数/表长<br>
+删除时把删除位置装上别的数防止搜索时阶段</p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
