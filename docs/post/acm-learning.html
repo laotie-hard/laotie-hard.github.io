@@ -405,7 +405,18 @@ vis[i]=0;   //  ！！！回溯
 **回溯**
 
 # 二分匹配
+匈牙利算法：
+**dfs**找点的最终匹配
+结论：二分图最小顶点覆盖==最大匹配数
 
+# 组合博弈
+记忆化dfs:
+全局设数组储存：
+````
+if(a[n])
+return a[n];  //避免多次计算某个值
+//  注意把a[n]存储下来
+````
 
 # 高精度
 
@@ -433,8 +444,7 @@ H（key）=key%p(p一般取小于等于表长的最大质数）
 f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 双哈希防冲突：
 设计f1,f2.利用pair<>设计双重取值（需要头文件utility）,等效平方倍区间
-
-# 。">
+。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -831,7 +841,18 @@ vis[i]=0;   //  ！！！回溯
 **回溯**
 
 # 二分匹配
+匈牙利算法：
+**dfs**找点的最终匹配
+结论：二分图最小顶点覆盖==最大匹配数
 
+# 组合博弈
+记忆化dfs:
+全局设数组储存：
+````
+if(a[n])
+return a[n];  //避免多次计算某个值
+//  注意把a[n]存储下来
+````
 
 # 高精度
 
@@ -859,8 +880,7 @@ H（key）=key%p(p一般取小于等于表长的最大质数）
 f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 双哈希防冲突：
 设计f1,f2.利用pair<>设计双重取值（需要头文件utility）,等效平方倍区间
-
-# 。">
+。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -1291,6 +1311,16 @@ vis[i]=0;   //  ！！！回溯
 <p>也可以在main里对一些情况进行剪枝<br>
 <strong>回溯</strong></p>
 <h1>二分匹配</h1>
+<p>匈牙利算法：<br>
+<strong>dfs</strong>找点的最终匹配<br>
+结论：二分图最小顶点覆盖==最大匹配数</p>
+<h1>组合博弈</h1>
+<p>记忆化dfs:<br>
+全局设数组储存：</p>
+<pre class="notranslate"><code class="notranslate">if(a[n])
+return a[n];  //避免多次计算某个值
+//  注意把a[n]存储下来
+</code></pre>
 <h1>高精度</h1>
 <h1>线段树</h1>
 <h1>树状数组</h1>
@@ -1313,8 +1343,7 @@ H（key）=key%p(p一般取小于等于表长的最大质数）<br>
 选定k,p（很大质数)<br>
 f(abcd......)=a</em>k^n-1+b*k^n-2......(映射)，把较大数取模防爆<br>
 双哈希防冲突：<br>
-设计f1,f2.利用pair&lt;&gt;设计双重取值（需要头文件utility）,等效平方倍区间</p>
-<h1></h1></div>
+设计f1,f2.利用pair&lt;&gt;设计双重取值（需要头文件utility）,等效平方倍区间</p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
