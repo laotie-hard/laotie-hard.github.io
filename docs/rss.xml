@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Wed, 16 Dec 2026 15:38:14 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Thu, 17 Dec 2026 16:11:43 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
 1.定义
 ```
 typedef int elemtype;
@@ -551,7 +551,9 @@ if(a[n])
 return a[n];  //避免多次计算某个值
 //  注意把a[n]存储下来
 ````
-
+关键：必败点（输或即将输的点），必胜点（下一步对方会败）
+若某步时后面所有的走法都会落入N则为P
+nim-sum:n位数异或和为0即为必败点
 # 高精度
 
 # 线段树
