@@ -56,7 +56,7 @@ int main(){
 
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围(int~2e+9)
 2.  边界数据值（特值），注意输入数据边界
-3.  算法的复杂度，打表防超时
+3.  算法的复杂度(时间，空间（是否原地）)，打表防超时
 4. 数学学习（数论，图论）{
 (a+b)%n==(a%n+b%n)%n
 (a*b)%m=(a%m*b%m)%m
@@ -467,7 +467,9 @@ H（key）=key%p(p一般取小于等于表长的最大质数）
 f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 双哈希防冲突：
 设计f1,f2.利用pair<>设计双重取值（需要头文件utility）,等效平方倍区间
-。">
+# 双指针
+奇偶双指针（根据某“靶子”交换）
+首尾双指针（适用于有序数组）。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -515,7 +517,7 @@ int main(){
 
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围(int~2e+9)
 2.  边界数据值（特值），注意输入数据边界
-3.  算法的复杂度，打表防超时
+3.  算法的复杂度(时间，空间（是否原地）)，打表防超时
 4. 数学学习（数论，图论）{
 (a+b)%n==(a%n+b%n)%n
 (a*b)%m=(a%m*b%m)%m
@@ -926,7 +928,9 @@ H（key）=key%p(p一般取小于等于表长的最大质数）
 f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 双哈希防冲突：
 设计f1,f2.利用pair<>设计双重取值（需要头文件utility）,等效平方倍区间
-。">
+# 双指针
+奇偶双指针（根据某“靶子”交换）
+首尾双指针（适用于有序数组）。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -1040,7 +1044,7 @@ int main(){
 <ol>
 <li>变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围(int~2e+9)</li>
 <li>边界数据值（特值），注意输入数据边界</li>
-<li>算法的复杂度，打表防超时</li>
+<li>算法的复杂度(时间，空间（是否原地）)，打表防超时</li>
 <li>数学学习（数论，图论）{<br>
 (a+b)%n==(a%n+b%n)%n<br>
 (a<em>b)%m=(a%m</em>b%m)%m<br>
@@ -1412,7 +1416,10 @@ H（key）=key%p(p一般取小于等于表长的最大质数）<br>
 选定k,p（很大质数)<br>
 f(abcd......)=a</em>k^n-1+b*k^n-2......(映射)，把较大数取模防爆<br>
 双哈希防冲突：<br>
-设计f1,f2.利用pair&lt;&gt;设计双重取值（需要头文件utility）,等效平方倍区间</p></div>
+设计f1,f2.利用pair&lt;&gt;设计双重取值（需要头文件utility）,等效平方倍区间</p>
+<h1>双指针</h1>
+<p>奇偶双指针（根据某“靶子”交换）<br>
+首尾双指针（适用于有序数组）</p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>

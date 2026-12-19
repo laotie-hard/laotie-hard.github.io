@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Fri, 18 Dec 2026 10:00:22 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>烙铁的博客</title><link>https://laotie-hard.github.io</link><description>某985大一新生学习计算机的日常</description><copyright>烙铁的博客</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg</url><title>avatar</title><link>https://laotie-hard.github.io</link></image><lastBuildDate>Sat, 19 Dec 2026 09:53:39 +0000</lastBuildDate><managingEditor>烙铁的博客</managingEditor><ttl>60</ttl><webMaster>烙铁的博客</webMaster><item><title>cslearning-数据结构-栈与队列</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---zhan-yu-dui-lie.html</link><description># 栈
 1.定义
 ```
 typedef int elemtype;
@@ -190,7 +190,7 @@ int main(){
 
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围(int~2e+9)
 2.  边界数据值（特值），注意输入数据边界
-3.  算法的复杂度，打表防超时
+3.  算法的复杂度(时间，空间（是否原地）)，打表防超时
 4. 数学学习（数论，图论）{
 (a+b)%n==(a%n+b%n)%n
 (a*b)%m=(a%m*b%m)%m
@@ -601,7 +601,9 @@ H（key）=key%p(p一般取小于等于表长的最大质数）
 f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 双哈希防冲突：
 设计f1,f2.利用pair&lt;&gt;设计双重取值（需要头文件utility）,等效平方倍区间
-。</description><guid isPermaLink="true">https://laotie-hard.github.io/post/acm-learning.html</guid><pubDate>Tue, 20 Oct 2026 01:35:54 +0000</pubDate></item><item><title>cslearning-数据结构-顺序线性表</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---shun-xu-xian-xing-biao.html</link><description>//由于我先在word上做笔记，部分大小写可能出现混乱（首字母）
+# 双指针
+奇偶双指针（根据某“靶子”交换）
+首尾双指针（适用于有序数组）。</description><guid isPermaLink="true">https://laotie-hard.github.io/post/acm-learning.html</guid><pubDate>Tue, 20 Oct 2026 01:35:54 +0000</pubDate></item><item><title>cslearning-数据结构-顺序线性表</title><link>https://laotie-hard.github.io/post/cslearning--shu-ju-jie-gou---shun-xu-xian-xing-biao.html</link><description>//由于我先在word上做笔记，部分大小写可能出现混乱（首字母）
 一：线性表
   1.数据元素的有限序列，由起始节点到终端结点，前驱与后继 
   2.1顺序存储：占用一片连续的存储空间
