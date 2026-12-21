@@ -470,9 +470,18 @@ f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 # 双指针
 奇偶双指针（根据某“靶子”交换）
 首尾双指针（适用于有序数组）
-# 拓扑排序和链式前向星
-## 拓扑排序
-画有向图，将**入度**为0，1，2...依次排序（找0入度，删边之后1入度再变0入度）。">
+# 拓扑排序
+画有向图，将**入度**为0，1，2...依次排序（找0入度，删边之后1入度再变0入度）
+图：邻接矩阵->邻接表：用struct结构储存出入度和权值，用vector<struct>
+# 最短路问题
+## Dijkstra算法（某一个到任意一个）
+从原点出发到临近v1点：
+最短路径：权值最小的一条
+次短路：权值第二小的一条；经过最短路径后再到该点
+......类似dp思想
+1）dist[p]=Map[v0][p]/标记大数据（表示还没有到达路径）   //原点到各个点的距离
+2）更新数组dist[p]=min{dist[p],Map[vi][k]+dist[vi]}
+关键路径：相反：max{......,......}。">
 <meta property="og:title" content="acm-learning">
 <meta property="og:description" content="# 输入
 ## 一行若干数：
@@ -934,9 +943,18 @@ f(abcd......)=a*k^n-1+b*k^n-2......(映射)，把较大数取模防爆
 # 双指针
 奇偶双指针（根据某“靶子”交换）
 首尾双指针（适用于有序数组）
-# 拓扑排序和链式前向星
-## 拓扑排序
-画有向图，将**入度**为0，1，2...依次排序（找0入度，删边之后1入度再变0入度）。">
+# 拓扑排序
+画有向图，将**入度**为0，1，2...依次排序（找0入度，删边之后1入度再变0入度）
+图：邻接矩阵->邻接表：用struct结构储存出入度和权值，用vector<struct>
+# 最短路问题
+## Dijkstra算法（某一个到任意一个）
+从原点出发到临近v1点：
+最短路径：权值最小的一条
+次短路：权值第二小的一条；经过最短路径后再到该点
+......类似dp思想
+1）dist[p]=Map[v0][p]/标记大数据（表示还没有到达路径）   //原点到各个点的距离
+2）更新数组dist[p]=min{dist[p],Map[vi][k]+dist[vi]}
+关键路径：相反：max{......,......}。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://laotie-hard.github.io/post/acm-learning.html">
 <meta property="og:image" content="https://k.sinaimg.cn/n/spider20191226/384/w640h544/20191226/54ab-imfiehq2615626.jpg/w700d1q75cms.jpg">
@@ -1426,9 +1444,18 @@ f(abcd......)=a</em>k^n-1+b*k^n-2......(映射)，把较大数取模防爆<br>
 <h1>双指针</h1>
 <p>奇偶双指针（根据某“靶子”交换）<br>
 首尾双指针（适用于有序数组）</p>
-<h1>拓扑排序和链式前向星</h1>
-<h2>拓扑排序</h2>
-<p>画有向图，将<strong>入度</strong>为0，1，2...依次排序（找0入度，删边之后1入度再变0入度）</p></div>
+<h1>拓扑排序</h1>
+<p>画有向图，将<strong>入度</strong>为0，1，2...依次排序（找0入度，删边之后1入度再变0入度）<br>
+图：邻接矩阵-&gt;邻接表：用struct结构储存出入度和权值，用vector</p>
+<h1>最短路问题</h1>
+<h2>Dijkstra算法（某一个到任意一个）</h2>
+<p>从原点出发到临近v1点：<br>
+最短路径：权值最小的一条<br>
+次短路：权值第二小的一条；经过最短路径后再到该点<br>
+......类似dp思想<br>
+1）dist[p]=Map[v0][p]/标记大数据（表示还没有到达路径）   //原点到各个点的距离<br>
+2）更新数组dist[p]=min{dist[p],Map[vi][k]+dist[vi]}<br>
+关键路径：相反：max{......,......}</p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
