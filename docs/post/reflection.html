@@ -328,7 +328,32 @@ int main() {
 <li>请注意数据读入对程序效率造成的影响。</li>
 <li>请注意本题的空间限制为 $8$ Mb。</li>
 </ul>
-<p><strong>异或的交换率：a^a=0;0^b=b;</strong></p></div>
+<p><strong>异或的交换率：a^a=0;0^b=b;</strong></p>
+<h1>q5:</h1>
+<h2>P3913 车的攻击</h2>
+<h2>题目描述</h2>
+<p>$N \times N$ 的国际象棋棋盘上有 $K$ 个车，第 $i$ 个车位于第 $R_i$ 行，第 $C_i$ 列。求至少被一个车攻击的格子数量。</p>
+<p>车可以攻击所有同一行或者同一列的地方。</p>
+<h2>输入格式</h2>
+<p>第 $1$ 行，$2$ 个整数 $N,K$。</p>
+<p>接下来 $K$ 行，每行 $2$ 个整数 $R_i,C_i$。</p>
+<h2>输出格式</h2>
+<p>$1$ 个整数，表示被攻击的格子数量。</p>
+<h2>输入输出样例 #1</h2>
+<h3>输入 #1</h3>
+<pre class="notranslate"><code class="notranslate">3 2
+1 2
+2 2
+</code></pre>
+<h3>输出 #1</h3>
+<pre class="notranslate"><code class="notranslate">7
+</code></pre>
+<h2>说明/提示</h2>
+<p>• 对于 $30%$ 的数据，$1 \le N \le 10^3$，$1 \le K \le 10^3$；</p>
+<p>• 对于 $60%$ 的数据，$1 \le N \le 10^6$，$1 \le K \le 10^6$；</p>
+<p>• 对于 $100%$ 的数据，$1 \le N \le 10^9$，$1 \le K \le 10^6$，$1 \le R_i , C_i \le N$。<br>
+思路：记录并去重<br>
+二维数组-&gt;两个一维数组（空间不足）-&gt;set(插入超时)-&gt;unordered_set(注意reserve空间)</p></div>
 <div style="font-size:small;margin-top:8px;float:right;"></div>
 
 <button class="btn btn-block" type="button" onclick="openComments()" id="cmButton">评论</button>
