@@ -445,6 +445,24 @@ return i;
 当long long也无法存放数值时：
 ## 加法：
 把一个大数转化为字符串，用vector倒序记录位数，逢十进一，然后倒序输出结果
+````
+                int carry=0;
+                for(int p,q=0;p<=k||q<=j||carry;){  //carry判断是否进制时操作
+                    int sum=carry;
+                    if (p <= k) sum += s[i-1][p] - '0';
+                    if (q <= j) sum += s[i-2][q] - '0';
+                    if(sum>9){
+                        carry=sum/10;
+                        sum=sum%10;
+                    }
+                    else{
+                        carry=0;
+                    }
+                    s[i]=s[i]+(char)('0'+sum);
+                    p++;
+                    q++;
+                }
+````
 # 线段树
 
 # 树状数组
@@ -920,6 +938,24 @@ return i;
 当long long也无法存放数值时：
 ## 加法：
 把一个大数转化为字符串，用vector倒序记录位数，逢十进一，然后倒序输出结果
+````
+                int carry=0;
+                for(int p,q=0;p<=k||q<=j||carry;){  //carry判断是否进制时操作
+                    int sum=carry;
+                    if (p <= k) sum += s[i-1][p] - '0';
+                    if (q <= j) sum += s[i-2][q] - '0';
+                    if(sum>9){
+                        carry=sum/10;
+                        sum=sum%10;
+                    }
+                    else{
+                        carry=0;
+                    }
+                    s[i]=s[i]+(char)('0'+sum);
+                    p++;
+                    q++;
+                }
+````
 # 线段树
 
 # 树状数组
@@ -1426,6 +1462,23 @@ return i;
 <p>当long long也无法存放数值时：</p>
 <h2>加法：</h2>
 <p>把一个大数转化为字符串，用vector倒序记录位数，逢十进一，然后倒序输出结果</p>
+<pre class="notranslate"><code class="notranslate">                int carry=0;
+                for(int p,q=0;p&lt;=k||q&lt;=j||carry;){  //carry判断是否进制时操作
+                    int sum=carry;
+                    if (p &lt;= k) sum += s[i-1][p] - '0';
+                    if (q &lt;= j) sum += s[i-2][q] - '0';
+                    if(sum&gt;9){
+                        carry=sum/10;
+                        sum=sum%10;
+                    }
+                    else{
+                        carry=0;
+                    }
+                    s[i]=s[i]+(char)('0'+sum);
+                    p++;
+                    q++;
+                }
+</code></pre>
 <h1>线段树</h1>
 <h1>树状数组</h1>
 <h1>字符串哈希&amp;&amp;哈希</h1>

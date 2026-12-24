@@ -433,6 +433,24 @@ return i;
 当long long也无法存放数值时：
 ## 加法：
 把一个大数转化为字符串，用vector倒序记录位数，逢十进一，然后倒序输出结果
+````
+                int carry=0;
+                for(int p,q=0;p<=k||q<=j||carry;){  //carry判断是否进制时操作
+                    int sum=carry;
+                    if (p <= k) sum += s[i-1][p] - '0';
+                    if (q <= j) sum += s[i-2][q] - '0';
+                    if(sum>9){
+                        carry=sum/10;
+                        sum=sum%10;
+                    }
+                    else{
+                        carry=0;
+                    }
+                    s[i]=s[i]+(char)('0'+sum);
+                    p++;
+                    q++;
+                }
+````
 # 线段树
 
 # 树状数组
