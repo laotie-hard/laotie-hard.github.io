@@ -40,6 +40,11 @@ int main(){
     return 0;
 }
 ```
+## 加快读入
+````
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+````
 # 前置数学
 
 1.  变量类型的设计：int or double,int or long long... 注意输入数据范围，也可通过乘除顺序的改变控制范围(int~2e+9)
